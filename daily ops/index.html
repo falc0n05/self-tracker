@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#0B0B0B">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Daily Ops">
+<title>Daily Ops — Run your life like a system</title>
+<meta name="description" content="A personal operating system for habits, health, focus, goals and daily execution. Track sleep, mood, mind, tasks and insights — privately, on your device.">
+<meta name="application-name" content="Daily Ops">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Daily Ops — Run your life like a system">
+<meta property="og:description" content="A personal operating system for your habits, health, focus, goals and daily execution.">
+<meta property="og:site_name" content="Daily Ops">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Daily Ops — Run your life like a system">
+<meta name="twitter:description" content="A personal operating system for habits, health, focus, goals and daily execution.">
+<link rel="icon" type="image/svg+xml" href="icons/favicon.svg">
+<link rel="icon" type="image/png" sizes="32x32" href="icons/favicon-32.png">
+<link rel="apple-touch-icon" sizes="180x180" href="icons/apple-touch-icon.png">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<body>
+<!-- Landing -->
+<div class="shell-landing" id="shellLanding" hidden></div>
+<!-- Auth -->
+<div class="shell-auth" id="shellAuth" hidden></div>
+<!-- Onboarding -->
+<div class="shell-onboard" id="shellOnboard" hidden></div>
+<!-- App -->
+<div class="app" id="app" data-sec="gold" hidden>
+  <aside class="side" id="side" aria-label="Main navigation"></aside>
+  <div class="main"><div class="glow" aria-hidden="true"></div><main id="panels"></main></div>
+</div>
+<nav class="bnav" id="bnav" aria-label="Sections" hidden></nav>
+<div id="splash" aria-hidden="true"><svg viewBox="8 8 48 48" width="76" height="76"><path d="M19 8H28A24 24 0 0 1 28 56H19A7 7 0 0 1 12 49V15A7 7 0 0 1 19 8ZM23 16H28A16 16 0 0 1 28 48H23A3 3 0 0 1 20 45V19A3 3 0 0 1 23 16Z" fill="var(--logo-ink,#fff)" fill-rule="evenodd"/><path d="M26 24.5L37 32L26 39.5" fill="none" stroke="#D5FF40" stroke-width="5.6" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+<button id="qaFab" aria-label="Quick add" aria-expanded="false" aria-controls="qaMenu" hidden>+</button>
+<div id="qaMenu" role="menu" hidden><button role="menuitem" data-qa="task">Add a task</button><button role="menuitem" data-qa="habit">Complete a habit</button><button role="menuitem" data-qa="sleep">Record sleep</button><button role="menuitem" data-qa="mood">Record mood</button><button role="menuitem" data-qa="journal">Write a journal entry</button><button role="menuitem" data-qa="goal">Add or update a goal</button><button role="menuitem" data-qa="checkin">Start daily check-in</button></div>
+<div class="toast" id="savebar" role="status" aria-live="polite">Saved</div>
+<div class="banner" id="storageBanner" role="alert" hidden></div>
+<div class="modalwrap" id="modalwrap" hidden><div class="modalcard" id="modalcard" role="dialog" aria-modal="true" aria-labelledby="modalTitle"></div></div>
+<input type="file" id="importFile" accept="application/json" hidden>
+
+
+<script src="js/icons.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
